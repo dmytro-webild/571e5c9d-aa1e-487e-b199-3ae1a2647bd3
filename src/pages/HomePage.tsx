@@ -28,7 +28,7 @@ export default function HomePage() {
         <ProductShopChequer
           buyText="Ask to buy"
           soldOutText="Sold out"
-          title="Core essentials"
+          title="LYFE ESSENTIALS"
           items={[
             {
               name: "LYFE Oversized Blank Tee",
