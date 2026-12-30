@@ -43,8 +43,9 @@ export default function HomePage() {
               name: "LYFE Oversized Blank Hoodie",
               price: "$45",
               description: "Hoodies: Men, Women",
-              imageSrc: "https://img.b2bpic.net/free-photo/white-hoodie-with-gloves-headphones_23-2148528015.jpg",
-              imageAlt: "White hoodie with gloves and headphones",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3CfdzokUBoyEceRoP249RtQN370/uploaded-1798654985398-aavqij28.png",
+              imageAlt: "Black oversized pullover hoodie with small white chest logo on a white background",
+              imageFit: "contain",
               href: "#contact"
             },
             {
