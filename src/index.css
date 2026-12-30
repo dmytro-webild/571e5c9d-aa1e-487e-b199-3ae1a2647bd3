@@ -9,33 +9,33 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #82d1ff;
-  --primary-cta-text: #0b1628;
-  --secondary-cta: #f4f5f7;
-  --secondary-cta-text: #111111;
-  --background-accent: #85a5d0;
+  --primary-cta: #16386e;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #d2d6dc;
+  --secondary-cta-text: #0d0e10;
+  --background-accent: #16386e;
 
   --background: #ffffff;
-  --foreground: #111111;
+  --foreground: #0d0e10;
   --card: #ffffff;
-  --card-foreground: #0b1628;
+  --card-foreground: #0d0e10;
   --popover: var(--card);
   --popover-foreground: var(--foreground);
   --primary: var(--primary-cta);
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #f4f5f7;
-  --muted-foreground: #494949;
+  --muted: #d2d6dc;
+  --muted-foreground: #4a4f57;
   --accent: var(--background-accent);
-  --accent-foreground: #2d394b;
-  --deep: #0b1628;
+  --accent-foreground: #ffffff;
+  --deep: #0d0e10;
   --deep-foreground: #ffffff;
   --destructive: #d92d20;
   --destructive-foreground: #ffffff;
-  --border: #e1e1e1;
-  --input: #f4f5f7;
-  --ring: #0b1628;
+  --border: #c4c9d1;
+  --input: #eceef1;
+  --ring: #16386e;
 
   --font-heading: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
   --font-body: "Inter", Helvetica, Arial, sans-serif;

@@ -53,7 +53,7 @@ const ContactGhostWordCard = ({
   const y = useTransform(scrollYProgress, [0.6, 1], ["0%", "80%"]);
 
   return (
-    <section ref={ref} aria-label={ariaLabel ?? title} className={cn("relative isolate overflow-hidden bg-deep py-[var(--section-space)] text-deep-foreground", className)}>
+    <section ref={ref} aria-label={ariaLabel ?? title} className={cn("relative isolate overflow-hidden bg-primary py-[var(--section-space)] text-primary-foreground", className)}>
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 -z-10 px-[clamp(1rem,1.5vw,1.5rem)] pt-[clamp(0.75rem,1.5vw,1.25rem)] [container-type:inline-size]">
         <motion.p
           style={
@@ -64,11 +64,11 @@ const ContactGhostWordCard = ({
               fontSize: `calc(190cqi / ${length})`,
             } as unknown as MotionStyle
           }
-          className="relative whitespace-nowrap text-center font-[family-name:var(--font-heading)] uppercase leading-[0.86] text-deep-foreground/20 [font-weight:var(--heading-weight)]"
+          className="relative whitespace-nowrap text-center font-[family-name:var(--font-heading)] uppercase leading-[0.86] text-primary-foreground/20 [font-weight:var(--heading-weight)]"
         >
           {word}
         </motion.p>
-        <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-deep to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-primary to-transparent" />
       </div>
       <motion.div
         initial={reduce ? false : { opacity: 0, y: kit.distance }}

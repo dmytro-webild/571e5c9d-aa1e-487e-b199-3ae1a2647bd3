@@ -29,7 +29,7 @@ const FeaturesRideAlongRows = ({ title, items, viewText = "View", ariaLabel, cla
   const hasImages = items.some((item) => item.imageSrc);
 
   return (
-    <section ref={sectionRef} aria-label={ariaLabel ?? title} data-scene="" className={cn("relative overflow-clip bg-deep py-[var(--section-space)] text-deep-foreground", className)}>
+    <section ref={sectionRef} aria-label={ariaLabel ?? title} data-scene="" className={cn("relative overflow-clip bg-muted py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto w-[var(--container)]">
         <MaskedLineReveal tag="h2" text={title} duration={0.6} stagger={0.04} ease={EXPO} className="mx-auto max-w-[16em] text-balance text-center text-[length:var(--text-h1)] leading-[1.1] [overflow-wrap:anywhere]" />
         <div {...listProps} className="relative mt-[clamp(3rem,7vw,7.5rem)]">
@@ -52,7 +52,7 @@ const FeaturesRideAlongRows = ({ title, items, viewText = "View", ariaLabel, cla
                   viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   transition={{ duration: 0.8, ease: EXPO, delay: Math.min(index, 3) * 0.06 }}
                   onMouseEnter={() => enterRow(index)}
-                  className="border-b border-deep-foreground/20 text-deep-foreground transition-[color,border-color] duration-[600ms] ease-[cubic-bezier(0.45,0,0.55,1)] hover:border-accent hover:text-accent hover:duration-200 hover:ease-[cubic-bezier(0.25,0.46,0.45,0.94)]"
+                  className="border-b border-foreground/20 text-foreground transition-[color,border-color] duration-[600ms] ease-[cubic-bezier(0.45,0,0.55,1)] hover:border-accent hover:text-accent hover:duration-200 hover:ease-[cubic-bezier(0.25,0.46,0.45,0.94)]"
                 >
                   {item.href ? (
                     <a href={item.href} className="block">
@@ -74,7 +74,7 @@ const FeaturesRideAlongRows = ({ title, items, viewText = "View", ariaLabel, cla
                 frameClassName="w-[clamp(10rem,22vw,20rem)] rounded-[var(--radius-image)]"
                 labelClassName="font-[family-name:var(--font-heading)] uppercase"
                 renderSlide={(index) => (
-                  <div key={index} className="relative aspect-square w-full bg-deep-foreground/10">
+                  <div key={index} className="relative aspect-square w-full bg-foreground/10">
                     {items[index].imageSrc && <Media src={items[index].imageSrc} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />}
                   </div>
                 )}
