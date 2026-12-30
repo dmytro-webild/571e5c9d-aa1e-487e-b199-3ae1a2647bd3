@@ -36,10 +36,10 @@ const NavbarYellowTileMedia = ({ brand, logoSrc, navItems, cta, socials = [], me
       <a
         href="#"
         aria-label={brand}
-        className={`fixed left-[var(--gutter)] top-[clamp(1.25rem,2.1vw,1.875rem)] z-[62] flex min-h-[44px] max-w-[45vw] items-center transition-[color,translate] duration-500 ${hidden ? "-translate-y-[calc(100%+2.5rem)]" : ""} ${open ? "text-primary-foreground" : "text-deep-foreground mix-blend-difference"}`}
+        className={`fixed left-[var(--gutter)] top-[clamp(1.25rem,2.1vw,1.875rem)] z-[62] flex min-h-[44px] max-w-[45vw] items-center transition-[color,translate] duration-500 ${hidden ? "-translate-y-[calc(100%+2.5rem)]" : ""} ${open ? "text-primary-foreground" : logoSrc ? "text-deep-foreground" : "text-deep-foreground mix-blend-difference"}`}
       >
         {logoSrc ? (
-          <img src={logoSrc} alt={brand} decoding="async" className={`h-[clamp(1.25rem,1.7vw,1.5rem)] w-auto object-contain ${open ? "" : "invert"}`} />
+          <img src={logoSrc} alt={brand} decoding="async" className={`h-[clamp(1.25rem,1.7vw,1.5rem)] w-auto object-contain ${open ? "" : "brightness-0"}`} />
         ) : (
           <p className="truncate font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-none pb-[0.2em] -mb-[0.2em]">{brand}</p>
         )}
