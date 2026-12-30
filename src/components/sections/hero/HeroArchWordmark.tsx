@@ -41,12 +41,12 @@ const SWAP_EASE = [0.77, 0, 0.175, 1] as const;
 const LEAVE_EASE = [0.7, 0, 0.84, 0] as const;
 
 const DEFAULT_ITEMS: ArchImage[] = [
-  { imageSrc: "https://images.pexels.com/photos/11535790/pexels-photo-11535790.jpeg?auto=compress&cs=tinysrgb&w=800", imageAlt: "" },
-  { imageSrc: "https://images.pexels.com/photos/15483629/pexels-photo-15483629.jpeg?auto=compress&cs=tinysrgb&w=800", imageAlt: "" },
-  { imageSrc: "https://images.pexels.com/photos/16982921/pexels-photo-16982921.jpeg?auto=compress&cs=tinysrgb&w=800", imageAlt: "" },
-  { imageSrc: "https://images.pexels.com/photos/8498414/pexels-photo-8498414.jpeg?auto=compress&cs=tinysrgb&w=800", imageAlt: "" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/portrait-man-wearing-hoodie_23-2148749615.jpg", imageAlt: "muscular man wearing dark gym hoodie" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/greyscale-shot-dark-tunnel-room-with-window_181624-20284.jpg", imageAlt: "dimly lit industrial concrete gym interior" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/trendy-colour-swatches-collage_23-2149901815.jpg", imageAlt: "black distressed cotton t-shirt on hanger" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/female-bodybuilder-posing-with-dumbbells_651396-546.jpg", imageAlt: "woman lifting weights in dark gym" },
   { imageSrc: "https://images.pexels.com/photos/34179816/pexels-photo-34179816.jpeg?auto=compress&cs=tinysrgb&w=800", imageAlt: "" },
-  { imageSrc: "https://images.pexels.com/photos/25752283/pexels-photo-25752283.jpeg?auto=compress&cs=tinysrgb&w=800", imageAlt: "" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/front-view-fit-woman-training-with-dumbells_23-2150255906.jpg", imageAlt: "urban gym with moody dramatic lighting" },
 ];
 
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
