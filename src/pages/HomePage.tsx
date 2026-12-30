@@ -26,36 +26,36 @@ export default function HomePage() {
           }}
           items={[
             {
-              imageSrc: "photo://athlete in oversized black t-shirt lifting barbell in dark concrete gym black and white",
-              imageAlt: "Athlete wearing oversized black tee lifting barbell in dark gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/shirtless-muscular-man-blue-shoes-holds-barbell_613910-15682.jpg",
+              imageAlt: "athlete lifting barbell dark gym"
             },
             {
-              imageSrc: "photo://moody black and white gym iron weight plates stacked on floor",
-              imageAlt: "Iron weight plates stacked in dark concrete gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/rough-metallic-surface-texture_23-2148953936.jpg",
+              imageAlt: "iron weight plates stacked floor"
             },
             {
-              imageSrc: "photo://man wearing heavy oversized black hoodie in gritty urban alley black and white",
-              imageAlt: "Man wearing oversized black hoodie in gritty concrete alley"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-stylish-young-african-man-standing-against-city-skyline_23-2148151906.jpg",
+              imageAlt: "man wearing oversized hoodie alley"
             },
             {
-              imageSrc: "photo://woman wearing oversized athletic hoodie resting in dark gym black and white",
-              imageAlt: "Woman wearing oversized hoodie inside dark training gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-smiley-woman-wearing-black-hoodie_23-2149359803.jpg",
+              imageAlt: "woman wearing oversized hoodie gym"
             },
             {
-              imageSrc: "photo://muscular hands covered in lifting chalk gripping steel barbell black and white",
-              imageAlt: "Chalked hands gripping steel barbell in dark gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-man-training-with-weightlifting_23-2148603848.jpg",
+              imageAlt: "chalky hands gripping steel barbell"
             },
             {
-              imageSrc: "photo://streetwear model in baggy sweatpants and black tee concrete wall black and white",
-              imageAlt: "Model in oversized tee and baggy sweatpants against concrete wall"
+              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-black-man-posing_23-2149028775.jpg",
+              imageAlt: "model in baggy sweatpants concrete"
             },
             {
-              imageSrc: "photo://dark underground powerlifting gym dumbbells moody lighting black and white",
-              imageAlt: "Dumbbells lined up in moody underground gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/3d-gym-equipment_23-2151114194.jpg",
+              imageAlt: "dark underground gym dumbbells"
             },
             {
-              imageSrc: "photo://woman athlete in oversized black tee training dark studio black and white",
-              imageAlt: "Woman athlete wearing oversized tee in dark training studio"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-posing-with-dumbbells-gym_651396-274.jpg",
+              imageAlt: "woman athlete training dark studio"
             }
           ]}
           introDelay={1.5}
@@ -70,20 +70,20 @@ export default function HomePage() {
             {
               title: "LYFE Oversized Blank Tee",
               date: "$40",
-              imageSrc: "photo://man wearing oversized blank black t-shirt standing in gritty concrete gym black and white",
-              imageAlt: "Man wearing oversized blank tee in concrete gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/handsome-man-is-engaged-gym_1157-32157.jpg",
+              imageAlt: "man in black t-shirt gym"
             },
             {
               title: "LYFE Oversized Blank Hoodie",
               date: "$45",
-              imageSrc: "photo://woman wearing oversized blank hoodie moody dark concrete background black and white",
-              imageAlt: "Woman wearing oversized blank hoodie against dark concrete"
+              imageSrc: "https://img.b2bpic.net/free-photo/person-using-eco-transport-new-york_23-2149219987.jpg",
+              imageAlt: "woman wearing oversized hoodie concrete"
             },
             {
               title: "LYFE Oversized Baggy Sweatpants",
               date: "$35",
-              imageSrc: "photo://baggy oversized sweatpants streetwear gym floor moody black and white",
-              imageAlt: "Baggy oversized sweatpants styled in dark gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-expressive-woman-posing-studio_23-2149429024.jpg",
+              imageAlt: "baggy sweatpants"
             }
           ]}
         />
@@ -105,8 +105,8 @@ export default function HomePage() {
                 "Hoodies",
                 "Sweatpants"
               ],
-              imageSrc: "photo://male athlete in black oversized hoodie moody gym portrait black and white",
-              imageAlt: "Male athlete wearing oversized black hoodie in dark gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-sportsman-exercising-park_1303-11514.jpg",
+              imageAlt: "male athlete in hoodie portrait"
             },
             {
               title: "Women",
@@ -116,8 +116,8 @@ export default function HomePage() {
                 "Hoodies",
                 "Sweatpants"
               ],
-              imageSrc: "photo://female athlete in oversized hoodie dark concrete gym black and white",
-              imageAlt: "Female athlete wearing oversized hoodie in concrete gym"
+              imageSrc: "https://img.b2bpic.net/free-photo/girl-gym_1157-4992.jpg",
+              imageAlt: "female athlete in hoodie gym"
             },
             {
               title: "New In",
@@ -126,8 +126,8 @@ export default function HomePage() {
                 "Men",
                 "Women"
               ],
-              imageSrc: "photo://dark streetwear oversized clothing rack industrial concrete studio black and white",
-              imageAlt: "Minimal oversized apparel hanging on rack in concrete studio"
+              imageSrc: "https://img.b2bpic.net/free-photo/fashion-clothing-shop-boutique-concept_53876-31870.jpg",
+              imageAlt: "clothing rack in industrial studio"
             }
           ]}
         />
@@ -212,8 +212,8 @@ export default function HomePage() {
             projectType: "Interest",
             message: "Note"
           }}
-          imageSrc="photo://dark underground concrete gym barbell racks dramatic lighting black and white"
-          imageAlt="Barbell racks inside a dark concrete gym"
+          imageSrc="https://img.b2bpic.net/free-photo/woman-fitness-home_1384-248.jpg"
+          imageAlt="underground gym barbell racks"
         />
       </div>
     </>
