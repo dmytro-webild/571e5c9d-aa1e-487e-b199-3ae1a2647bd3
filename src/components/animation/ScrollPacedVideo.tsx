@@ -186,8 +186,8 @@ const ScrollPacedVideo = ({
             />
           ) : (
             <img
-              src="https://images.pexels.com/photos/39219673/pexels-photo-39219673.jpeg?auto=compress&cs=tinysrgb&w=1200"
-              alt=""
+              src="https://img.b2bpic.net/free-photo/medium-shot-young-man-wearing-hoodie_23-2149359878.jpg"
+              alt="person wearing oversized comfortable hoodie"
               className="absolute inset-0 w-full h-full object-cover"
             />
           )}
