@@ -34,8 +34,8 @@ export default function HomePage() {
               name: "LYFE Oversized Blank Tee",
               price: "$40",
               description: "Tees: Men, Women",
-              imageSrc: "https://img.b2bpic.net/free-photo/shirt-mockup-concept-with-plain-clothing_23-2149448765.jpg",
-              imageAlt: "Shirt mockup concept with plain clothing",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3CfdzokUBoyEceRoP249RtQN370/uploaded-1798653773170-k4hi8ibz.png",
+              imageAlt: "Washed black oversized t-shirt with small white chest logo on a gray background",
               href: "#contact"
             },
             {
