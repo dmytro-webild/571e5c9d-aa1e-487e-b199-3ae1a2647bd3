@@ -1,10 +1,12 @@
 import { Outlet } from "react-router-dom";
 import NavbarYellowTileMedia from "@/components/navbars/NavbarYellowTileMedia";
 import FooterColumnLines from "@/components/sections/footer/FooterColumnLines";
+import NameWipeLoader from "@/components/showcase/NameWipeLoader";
 
 export default function Layout() {
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="ink" data-card="plain" data-pattern="columns">
+      <NameWipeLoader name="LYFE" subtitle="Premium Gym Wear" />
       <header data-webild-section="Header">
         <NavbarYellowTileMedia
           brand="LYFE"
