@@ -1,5 +1,4 @@
 import HeroStatsTakeoverMedia from "@/components/sections/hero/HeroStatsTakeoverMedia";
-import ScrollPacedVideo from "@/components/animation/ScrollPacedVideo";
 import ProductShopChequer from "@/components/sections/product/ProductShopChequer";
 import FeaturesRideAlongRows from "@/components/sections/features/FeaturesRideAlongRows";
 import ContactGhostWordCard from "@/components/sections/contact/ContactGhostWordCard";
@@ -8,12 +7,12 @@ export default function HomePage() {
   return (
     <>
       <div id="home" data-webild-section="HeroStatsTakeoverMedia" data-webild-section-id="HeroStatsTakeoverMedia-1" data-section="home">
-        <HeroStatsTakeoverMedia videoSrc="https://storage.googleapis.com/webild/users/user_3CfdzokUBoyEceRoP249RtQN370/generated/videos/first-build-571e5c9d-aa1e-487e-b199-3ae1a2647bd3-1798651813875.mp4"
+        <HeroStatsTakeoverMedia videoSrc="https://storage.googleapis.com/webild/default/templates/videos/gym/film.mp4"
           title="LYFE"
           description=""
           stats={[]}
-          imageSrc="https://img.b2bpic.net/free-photo/light-brown-beige-pants-indoors-still-life_23-2150756306.jpg"
-          imageAlt="beige pants draped on chair"
+          imageSrc="https://storage.googleapis.com/webild/default/templates/videos/gym/poster.webp"
+          imageAlt="Gym walkthrough"
           primaryButton={{
             text: "Shop Now",
             href: "#product-shop-chequer"
@@ -24,18 +23,6 @@ export default function HomePage() {
           }}
           loader={false}
         />
-      </div>
-
-      <div id="walkthrough" data-webild-section="ScrollPacedVideo" data-webild-section-id="ScrollPacedVideo-1" data-section="walkthrough">
-        <section data-surface="deep" aria-label="Video walkthrough" className="relative bg-deep">
-          <ScrollPacedVideo
-            videoSrc="https://storage.googleapis.com/webild/default/templates/videos/gym/film.mp4"
-            posterSrc="https://storage.googleapis.com/webild/default/templates/videos/gym/poster.webp"
-            scrollLength="200vh"
-            stillOnReducedMotion
-            className="bg-deep"
-          />
-        </section>
       </div>
 
       <div id="product-shop-chequer" data-webild-section="ProductShopChequer" data-webild-section-id="ProductShopChequer-1" data-section="product-shop-chequer">
