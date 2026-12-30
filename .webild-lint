@@ -1,0 +1,7 @@
+src/components/Layout.tsx
+src/components/sections/contact/ContactGhostWordCard.tsx
+src/components/sections/features/FeaturesRideAlongRows.tsx
+src/components/sections/footer/FooterColumnLines.tsx
+src/components/sections/hero/HeroStatsTakeoverMedia.tsx
+src/components/sections/product/ProductShopChequer.tsx
+src/pages/HomePage.tsx
