@@ -65,10 +65,8 @@ const ContactArchWindow = ({
   const { scrollYProgress: enter } = useScroll({ target: ref, offset: ["start end", "start start"] });
   const clipPath = useTransform(enter, (p) => {
     const o = 1 - Math.pow(1 - Math.min(1, Math.max(0, p)), 2);
-    const side = (1 - o) * 32;
-    const radius = ((100 - side * 2) / 2) * (1 - o);
-    const corner = (1 - o) * 1.5;
-    return `inset(${(1 - o) * 12}% ${side}% ${(1 - o) * 4}% ${side}% round ${radius}vw ${radius}vw ${corner}rem ${corner}rem)`;
+    const side = (1 - o) * 24;
+    return `inset(${(1 - o) * 10}% ${side}% ${(1 - o) * 4}% ${side}% round 0rem)`;
   });
   const { scrollYProgress: pass } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const drift = useTransform(pass, (p) => `${(Math.min(1, Math.max(0, p)) * 2 - 1) * 8}%`);
@@ -79,9 +77,9 @@ const ContactArchWindow = ({
 
   const inputClass = cn(
     "w-full min-w-0 rounded-[var(--radius)] border px-4 py-3 text-[length:var(--text-body)] leading-[1.3] outline-none transition-colors",
-    onPhoto ? "border-white/25 bg-white/10 text-white placeholder:text-white/60 focus:border-white" : "border-border bg-background text-foreground placeholder:text-muted-foreground focus:border-foreground",
+    onPhoto ? "border-white/30 bg-black/60 text-white placeholder:text-white/55 focus:border-white" : "border-border bg-background text-foreground placeholder:text-muted-foreground focus:border-foreground",
   );
-  const labelClass = cn("text-[length:var(--text-small)] font-medium leading-[1.2]", onPhoto ? "text-white/70" : "text-muted-foreground");
+  const labelClass = cn("font-mono text-[length:var(--text-label)] font-medium uppercase leading-[1.2] tracking-[var(--label-tracking)]", onPhoto ? "text-white/75" : "text-muted-foreground");
 
   const heading = (
     <div className="flex min-w-0 flex-col gap-5">
@@ -155,7 +153,7 @@ const ContactArchWindow = ({
         <p className={labelClass}>{labels.message}</p>
         <textarea id={`${uid}-message`} required name="message" rows={4} className={cn(inputClass, "resize-none")} />
       </label>
-      <button type="submit" disabled={form.sending} aria-live="polite" className={cn(onPhoto ? "btn-secondary" : "btn-primary", "mt-1 w-full")}>
+      <button type="submit" disabled={form.sending} aria-live="polite" className="btn-primary mt-1 w-full">
         <p className="btn-label">{form.sending ? sendingText : form.failed ? errorText : submitText}</p>
       </button>
     </form>
@@ -185,10 +183,10 @@ const ContactArchWindow = ({
             className="absolute inset-x-0 top-[-10%] h-[120%] w-full object-cover will-change-transform"
           />
         </motion.div>
-        <div aria-hidden="true" className="absolute inset-0 bg-black/45" />
+        <div aria-hidden="true" className="absolute inset-0 bg-black/65" />
         <div className="relative mx-auto grid w-[var(--container)] grid-cols-1 items-center gap-x-[var(--gap)] gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-6">{heading}</div>
-          <div className="min-w-0 rounded-[var(--radius-card)] border border-white/20 bg-black/40 p-[clamp(1.25rem,2.4vw,2.5rem)] lg:col-span-6 xl:col-span-5 xl:col-start-8">{panel}</div>
+          <div className="min-w-0 rounded-[var(--radius-card)] border border-white/25 bg-black/75 p-[clamp(1.25rem,2.4vw,2.5rem)] backdrop-blur-xs lg:col-span-6 xl:col-span-5 xl:col-start-8">{panel}</div>
         </div>
       </motion.div>
     </section>

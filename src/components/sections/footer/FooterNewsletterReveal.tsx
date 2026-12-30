@@ -171,8 +171,8 @@ const FooterNewsletterReveal = ({
           ) : (
           <div
             aria-hidden="true"
-            style={{ fontSize: `calc(100cqw / ${Math.max(3, letters.length * 0.62).toFixed(2)})` }}
-            className="whitespace-nowrap pb-[0.04em] text-center leading-[0.82] tracking-[-0.05em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]"
+            style={{ fontSize: `calc(100cqw / ${Math.max(3, letters.length * 0.48).toFixed(2)})` }}
+            className="whitespace-nowrap pb-[0.04em] text-center uppercase leading-[0.82] tracking-[0.02em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]"
           >
             {letters.map((letter, i) => (
               <motion.div

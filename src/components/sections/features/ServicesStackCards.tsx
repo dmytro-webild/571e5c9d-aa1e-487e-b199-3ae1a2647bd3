@@ -57,19 +57,19 @@ const ServiceCard = ({ item, index, last, reduce }: CardProps) => {
       >
         <motion.div
           style={{ scale }}
-          className={cn("relative origin-top overflow-hidden rounded-[var(--radius-card)] text-deep", tints[index % tints.length])}
+          className={cn("relative origin-top overflow-hidden rounded-[var(--radius-card)] border border-foreground/15 text-foreground", tints[index % tints.length])}
         >
           <div className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-[var(--gap)] gap-y-[clamp(1.5rem,3vw,2.5rem)] p-[clamp(1.25rem,2.6vw,2.5rem)] lg:min-h-[clamp(22rem,30vw,28rem)] lg:grid-cols-12">
             <motion.p
               aria-hidden="true"
               variants={blur}
               custom={0.05}
-              className="col-start-1 row-start-1 whitespace-nowrap text-[length:var(--text-small)] font-medium leading-none tabular-nums opacity-70 lg:col-span-7"
+              className="col-start-1 row-start-1 whitespace-nowrap font-mono text-[length:var(--text-label)] font-medium uppercase leading-none tracking-[var(--label-tracking)] tabular-nums text-muted-foreground lg:col-span-7"
             >
               {String(index + 1).padStart(2, "0")}
             </motion.p>
             {item.imageSrc && (
-              <div className="col-start-2 row-start-1 aspect-[3/4] w-[clamp(5rem,22vw,7rem)] overflow-hidden rounded-t-full rounded-b-[var(--radius-image)] lg:col-span-4 lg:col-start-9 lg:row-span-2 lg:aspect-auto lg:h-full lg:min-h-[clamp(16rem,24vw,22rem)] lg:w-full">
+              <div className="col-start-2 row-start-1 aspect-[3/4] w-[clamp(5rem,22vw,7rem)] overflow-hidden rounded-[var(--radius-image)] border border-foreground/15 lg:col-span-4 lg:col-start-9 lg:row-span-2 lg:aspect-auto lg:h-full lg:min-h-[clamp(16rem,24vw,22rem)] lg:w-full">
                 <motion.div
                   variants={{
                     hidden: { clipPath: "inset(100% 0% 0% 0%)" },
@@ -97,7 +97,7 @@ const ServiceCard = ({ item, index, last, reduce }: CardProps) => {
                 {item.title}
               </motion.h3>
               {item.description && (
-                <motion.p variants={blur} custom={0.18} className="max-w-[36ch] text-[length:var(--text-body)] leading-[1.45] opacity-80 [overflow-wrap:anywhere]">
+                <motion.p variants={blur} custom={0.18} className="max-w-[36ch] text-[length:var(--text-body)] leading-[1.45] text-muted-foreground [overflow-wrap:anywhere]">
                   {item.description}
                 </motion.p>
               )}
@@ -106,7 +106,7 @@ const ServiceCard = ({ item, index, last, reduce }: CardProps) => {
                   {tags.map((tag, tagIndex) => (
                     <p
                       key={tagIndex}
-                      className="whitespace-nowrap rounded-full border border-current/20 px-3 py-[0.45rem] font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)]"
+                      className="whitespace-nowrap rounded-none border border-foreground/30 px-3 py-[0.45rem] font-mono text-[length:var(--text-label)] uppercase leading-none tracking-[var(--label-tracking)] text-foreground"
                     >
                       {tag}
                     </p>

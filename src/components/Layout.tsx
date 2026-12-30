@@ -4,7 +4,8 @@ import FooterNewsletterReveal from "@/components/sections/footer/FooterNewslette
 
 export default function Layout() {
   return (
-    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="square" data-card="default" data-pattern="none">
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="square" data-card="default" data-pattern="grid">
+      <div className="grunge-grain" aria-hidden="true" />
       <header data-webild-section="Header">
         <NavbarCrossMenu
           brand="LYFE"
@@ -46,10 +47,11 @@ export default function Layout() {
           logoSrc="https://i.imgur.com/your-provided-logo-url-here.png"
         />
       </header>
-      <main className="flex-grow" data-button="square" data-card="default" data-pattern="none">
+      <main className="flex-grow" data-button="square" data-card="default" data-pattern="grid">
+        <div className="kit-pattern" aria-hidden="true" />
         <Outlet />
       </main>
-      <footer data-webild-section="Footer" id="footer" data-section="footer" className="relative z-10 flex min-h-svh flex-col justify-end bg-card pt-[clamp(4rem,9svh,6rem)]">
+      <footer data-webild-section="Footer" id="footer" data-section="footer" className="relative z-10 flex min-h-svh flex-col justify-end border-t border-border bg-card pt-[clamp(4rem,9svh,6rem)]">
         <FooterNewsletterReveal
           brand="LYFE"
           socials={[

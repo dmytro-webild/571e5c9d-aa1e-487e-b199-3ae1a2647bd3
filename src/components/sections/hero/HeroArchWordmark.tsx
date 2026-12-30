@@ -96,7 +96,7 @@ const Tile = ({ item, index, n, geo, x, animateIn, delay, duration, ease }: Tile
       initial={animateIn ? { y: "110%" } : false}
       animate={{ y: "0%" }}
       transition={{ duration: duration + 0.2, ease, delay }}
-      className="absolute inset-y-0 left-0 overflow-hidden rounded-t-full bg-card will-change-transform"
+      className="absolute inset-y-0 left-0 overflow-hidden rounded-none border border-border/70 bg-card will-change-transform"
     >
       <div className="absolute inset-0">
         <MotionMedia
@@ -216,7 +216,7 @@ export const ArchHeroHead = ({ label, title, rotatingWords, rotateIn = "title", 
                 interval={2.2}
                 delay={startAt + 1.2}
                 className="whitespace-nowrap text-[length:inherit] md:text-[length:inherit] leading-[1.02] tracking-[var(--heading-tracking)] [font-weight:var(--heading-weight)]"
-                wordClassName="rounded-[0.18em] bg-tint-1 px-[0.14em] text-deep"
+                wordClassName="rounded-none bg-foreground px-[0.14em] text-background"
               />
               {after && <div aria-hidden="true" className="whitespace-nowrap">{after}</div>}
               </div>
@@ -233,13 +233,13 @@ export const ArchHeroHead = ({ label, title, rotatingWords, rotateIn = "title", 
       </div>
       {(primaryButton || secondaryButton) && (
         <motion.div {...rise(delay + 0.2)} className="mt-[clamp(1.25rem,3svh,2rem)] flex flex-wrap items-center justify-center gap-[0.6rem]">
-          {primaryButton && (
-            <a href={primaryButton.href ?? "#"} className="btn-primary min-h-[2.5rem] px-[1rem] py-[0.5rem]">
+          {primaryButton?.text && (
+            <a href={primaryButton.href ?? "#"} className="btn-primary min-h-[2.75rem] px-[1.5rem] py-[0.625rem]">
               <p className="btn-label">{primaryButton.text}</p>
             </a>
           )}
-          {secondaryButton && (
-            <a href={secondaryButton.href ?? "#"} className="btn-secondary min-h-[2.5rem] px-[1rem] py-[0.5rem]">
+          {secondaryButton?.text && (
+            <a href={secondaryButton.href ?? "#"} className="btn-secondary min-h-[2.75rem] px-[1.5rem] py-[0.625rem]">
               <p className="btn-label">{secondaryButton.text}</p>
             </a>
           )}

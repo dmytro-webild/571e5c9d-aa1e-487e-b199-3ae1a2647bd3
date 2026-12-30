@@ -26,7 +26,7 @@ type LoaderArchRiseProps = ArchHeroHeadProps & {
   onComplete?: () => void;
 };
 
-const ARCHES = ["bg-tint-1", "bg-tint-2", "bg-tint-3", "bg-tint-1", "bg-tint-2"];
+const ARCHES = ["bg-foreground/25", "bg-foreground/45", "bg-foreground", "bg-foreground/45", "bg-foreground/25"];
 
 const LoaderArchRise = ({ label, title, brand, onComplete }: LoaderArchRiseProps) => {
   const text = brand || label || title;
@@ -36,7 +36,8 @@ const LoaderArchRise = ({ label, title, brand, onComplete }: LoaderArchRiseProps
       onComplete={onComplete}
       liftAt={1.1}
       doneAt={2}
-      curtainClassNames={["text-tint-1", "text-tint-3", "text-foreground"]}
+      coverClassName="bg-background"
+      curtainClassNames={["text-tint-3", "text-tint-2", "text-background"]}
       intro={
         <>
           {text && (
@@ -45,7 +46,7 @@ const LoaderArchRise = ({ label, title, brand, onComplete }: LoaderArchRiseProps
                 initial={{ y: "110%" }}
                 animate={{ y: "0%" }}
                 transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
-                className="text-center font-[family-name:var(--font-heading)] text-[length:max(1.5rem,var(--text-h3))] leading-[1.1] tracking-[var(--heading-tracking)] text-primary-foreground"
+                className="text-center font-[family-name:var(--font-heading)] text-[length:max(1.75rem,var(--text-h3))] font-bold uppercase leading-[1.05] tracking-[0.04em] text-foreground"
               >
                 {text}
               </motion.p>
@@ -58,7 +59,7 @@ const LoaderArchRise = ({ label, title, brand, onComplete }: LoaderArchRiseProps
                 initial={{ y: "102%" }}
                 animate={{ y: "0%" }}
                 transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1], delay: 0.15 + i * 0.07 }}
-                className={`h-full w-[min(12vw,3.75rem)] rounded-t-full ${tint}`}
+                className={`h-full w-[min(10vw,3rem)] rounded-none ${tint}`}
               />
             ))}
           </div>

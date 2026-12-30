@@ -15,12 +15,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroArchWordmark" data-webild-section-id="HeroArchWordmark-1" data-section="hero" data-scene>
         <HeroArchWordmark
           title="Minimal streetwear essentials"
-          rotatingWords={[
-            "brands",
-            "websites",
-            "campaigns"
-          ]}
-          rotateIn="middle"
+          rotatingWords={[]}
           primaryButton={{
             text: "Shop Now",
             href: "#gallery"
@@ -31,36 +26,36 @@ export default function HomePage() {
           }}
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/tailoring-items-arrangement-still-life_23-2149647260.jpg",
-              imageAlt: "tailoring items arranged on table"
+              imageSrc: "photo://athlete in oversized black t-shirt lifting barbell in dark concrete gym black and white",
+              imageAlt: "Athlete wearing oversized black tee lifting barbell in dark gym"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/geometric-shape-background-white-grey-studio-room-minimalist-mockup-podium-display_1258-112743.jpg",
-              imageAlt: "minimalist white studio podium"
+              imageSrc: "photo://moody black and white gym iron weight plates stacked on floor",
+              imageAlt: "Iron weight plates stacked in dark concrete gym"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/teenager-boy-stylish-clothes-posing_23-2149085228.jpg",
-              imageAlt: "teenager boy posing in clothes"
+              imageSrc: "photo://man wearing heavy oversized black hoodie in gritty urban alley black and white",
+              imageAlt: "Man wearing oversized black hoodie in gritty concrete alley"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-wearing-white-blank-t-shirt-standing_273609-13666.jpg",
-              imageAlt: "Woman wearing white blank t-shirt standing"
+              imageSrc: "photo://woman wearing oversized athletic hoodie resting in dark gym black and white",
+              imageAlt: "Woman wearing oversized hoodie inside dark training gym"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/fashion-style-beauty-concept-attractive-young-dark-skinned-female-model-wearing-casual-clothes-posing-indoors-white-blank-wall_273609-2010.jpg",
-              imageAlt: "woman standing against white wall"
+              imageSrc: "photo://muscular hands covered in lifting chalk gripping steel barbell black and white",
+              imageAlt: "Chalked hands gripping steel barbell in dark gym"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/teenager-boy-stylish-clothes-posing_23-2149085194.jpg?_wi=1",
-              imageAlt: "Teenager boy in stylish clothes posing"
+              imageSrc: "photo://streetwear model in baggy sweatpants and black tee concrete wall black and white",
+              imageAlt: "Model in oversized tee and baggy sweatpants against concrete wall"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/teenager-boy-stylish-clothes-posing_23-2149085187.jpg",
-              imageAlt: "Teenager boy in stylish clothes posing"
+              imageSrc: "photo://dark underground powerlifting gym dumbbells moody lighting black and white",
+              imageAlt: "Dumbbells lined up in moody underground gym"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/indoor-shot-beautiful-young-woman-stylish-clothing-posing-isolated-against-white-studio-wall_273609-9267.jpg",
-              imageAlt: "Indoor shot of beautiful young woman in stylish clothing posing isolated against white studio wall"
+              imageSrc: "photo://woman athlete in oversized black tee training dark studio black and white",
+              imageAlt: "Woman athlete wearing oversized tee in dark training studio"
             }
           ]}
           introDelay={1.5}
@@ -75,20 +70,20 @@ export default function HomePage() {
             {
               title: "LYFE Oversized Blank Tee",
               date: "$40",
-              imageSrc: "https://img.b2bpic.net/free-photo/teenager-boy-stylish-clothes-posing_23-2149085194.jpg?_wi=2",
-              imageAlt: "Teenager boy in stylish clothes posing"
+              imageSrc: "photo://man wearing oversized blank black t-shirt standing in gritty concrete gym black and white",
+              imageAlt: "Man wearing oversized blank tee in concrete gym"
             },
             {
               title: "LYFE Oversized Blank Hoodie",
               date: "$45",
-              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-woman-posing-floor-with-hoodie_23-2149359835.jpg",
-              imageAlt: "Full shot woman posing on floor with hoodie"
+              imageSrc: "photo://woman wearing oversized blank hoodie moody dark concrete background black and white",
+              imageAlt: "Woman wearing oversized blank hoodie against dark concrete"
             },
             {
               title: "LYFE Oversized Baggy Sweatpants",
               date: "$35",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-model-demonstrating-cloths_1303-30781.jpg",
-              imageAlt: "Woman model demonstrating cloths"
+              imageSrc: "photo://baggy oversized sweatpants streetwear gym floor moody black and white",
+              imageAlt: "Baggy oversized sweatpants styled in dark gym"
             }
           ]}
         />
@@ -110,8 +105,8 @@ export default function HomePage() {
                 "Hoodies",
                 "Sweatpants"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/white-hoodie-with-cookies-plate_23-2148528021.jpg",
-              imageAlt: "White hoodie with cookies plate"
+              imageSrc: "photo://male athlete in black oversized hoodie moody gym portrait black and white",
+              imageAlt: "Male athlete wearing oversized black hoodie in dark gym"
             },
             {
               title: "Women",
@@ -121,8 +116,8 @@ export default function HomePage() {
                 "Hoodies",
                 "Sweatpants"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/young-stylish-woman-looking-her-shoulder-smiling-happy-standing-beige-hoodie-white-background-copy-space_176420-48504.jpg",
-              imageAlt: "Young stylish woman looking behind her shoulder and smiling happy standing in beige hoodie over white background Copy space"
+              imageSrc: "photo://female athlete in oversized hoodie dark concrete gym black and white",
+              imageAlt: "Female athlete wearing oversized hoodie in concrete gym"
             },
             {
               title: "New In",
@@ -131,8 +126,8 @@ export default function HomePage() {
                 "Men",
                 "Women"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/hot-drink-present-warm-clothes_23-2147936933.jpg",
-              imageAlt: "Hot drink and present on warm clothes"
+              imageSrc: "photo://dark streetwear oversized clothing rack industrial concrete studio black and white",
+              imageAlt: "Minimal oversized apparel hanging on rack in concrete studio"
             }
           ]}
         />
@@ -217,6 +212,8 @@ export default function HomePage() {
             projectType: "Interest",
             message: "Note"
           }}
+          imageSrc="photo://dark underground concrete gym barbell racks dramatic lighting black and white"
+          imageAlt="Barbell racks inside a dark concrete gym"
         />
       </div>
     </>

@@ -34,7 +34,7 @@ const DEFAULT_ITEMS: Project[] = [
 ];
 
 const Photo = ({ item, drift, className }: { item: Project; drift?: MotionValue<string>; className: string }) => (
-  <div className={cn("relative overflow-hidden rounded-[var(--radius-image)]", className)}>
+  <div className={cn("relative overflow-hidden rounded-[var(--radius-image)] border border-border", className)}>
     <MotionMedia
       src={item.imageSrc}
       alt={item.imageAlt ?? ""}
@@ -90,9 +90,9 @@ const TrackCard = ({ item, index, drift }: { item: Project; index: number; drift
 };
 
 const TintField = ({ index, total }: { index: number; total: number }) => (
-  <div aria-hidden="true" className={cn("mt-[22svh] flex h-[24svh] w-[18svh] flex-col justify-between rounded-[var(--radius-card)] p-[1rem] pt-[2.5svh] text-foreground", TINTS[index % TINTS.length])}>
+  <div aria-hidden="true" className={cn("mt-[22svh] flex h-[24svh] w-[18svh] flex-col justify-between rounded-[var(--radius-card)] border border-foreground/20 p-[1rem] pt-[2.5svh] text-foreground", TINTS[index % TINTS.length])}>
     <p aria-hidden="true" className="text-center text-[length:var(--text-h2)] leading-none tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)]">{pad(index)}</p>
-    <p aria-hidden="true" className="text-center text-[length:var(--text-label)] leading-none [font-family:var(--font-label)]">/{pad(total)}</p>
+    <p aria-hidden="true" className="text-center text-[length:var(--text-label)] leading-none text-muted-foreground [font-family:var(--font-label)]">/{pad(total)}</p>
   </div>
 );
 
@@ -122,7 +122,7 @@ const Heading = ({ title, label, reduce, className }: { title: string; label?: s
           ))}
         </div>
       </h2>
-      {label && <p className="flex shrink-0 items-center gap-2 whitespace-nowrap lg:pb-[0.6em] text-[length:var(--text-small)] font-medium leading-none text-muted-foreground before:h-3 before:w-2.5 before:shrink-0 before:rounded-t-full before:bg-tint-3 before:content-['']">{label.replace(/^\(\s*|\s*\)$/g, "")}</p>}
+      {label && <p className="flex shrink-0 items-center gap-2.5 whitespace-nowrap font-mono uppercase tracking-[var(--label-tracking)] lg:pb-[0.6em] text-[length:var(--text-label)] font-medium leading-none text-muted-foreground before:h-2.5 before:w-2.5 before:shrink-0 before:rounded-none before:bg-foreground before:content-['']">{label.replace(/^\(\s*|\s*\)$/g, "")}</p>}
     </div>
   );
 };
