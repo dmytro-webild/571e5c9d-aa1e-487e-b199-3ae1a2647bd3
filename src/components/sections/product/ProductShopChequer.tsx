@@ -16,6 +16,7 @@ type ShopItem = {
   description?: string;
   imageSrc?: string;
   imageAlt?: string;
+  imageFit?: "cover" | "contain";
   soldOut?: boolean;
   href?: string;
   onClick?: () => void;
@@ -54,7 +55,12 @@ const Tile = ({ item, index, priceChars, buyText, soldOutText }: { item: ShopIte
     >
       <ShopAction
         item={item}
-        className={cn("relative block w-full overflow-hidden bg-secondary before:block before:pt-[100%] before:content-['']", phoneFlip ? "order-2" : "order-1", deskFlip ? "lg:order-2" : "lg:order-1")}
+        className={cn(
+          "relative block w-full overflow-hidden before:block before:pt-[100%] before:content-['']",
+          item.imageFit === "contain" ? "bg-white" : "bg-secondary",
+          phoneFlip ? "order-2" : "order-1",
+          deskFlip ? "lg:order-2" : "lg:order-1"
+        )}
       >
         {item.imageSrc ? (
           <MotionMedia
@@ -65,7 +71,7 @@ const Tile = ({ item, index, priceChars, buyText, soldOutText }: { item: ShopIte
             initial={reduce ? false : { scale: 1.18 }}
             animate={inView && ready ? { scale: 1 } : undefined}
             transition={{ duration: kit.slow, ease: kit.ease, delay: (index % 2) * 0.12 }}
-            className="absolute inset-0 size-full object-cover"
+            className={cn("absolute inset-0 size-full", item.imageFit === "contain" ? "object-contain p-3" : "object-cover")}
           />
         ) : (
           <div aria-hidden="true" className="absolute inset-0 bg-[conic-gradient(color-mix(in_srgb,var(--foreground)_12%,transparent)_25%,transparent_0_50%,color-mix(in_srgb,var(--foreground)_12%,transparent)_0_75%,transparent_0)] bg-[length:3rem_3rem] bg-[position:left_bottom]" />
