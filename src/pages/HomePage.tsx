@@ -51,8 +51,9 @@ export default function HomePage() {
               name: "LYFE Oversized Baggy Sweatpants",
               price: "$35",
               description: "Sweatpants: Men, Women",
-              imageSrc: "https://img.b2bpic.net/free-photo/light-brown-beige-pants-indoors-still-life_23-2150756301.jpg",
-              imageAlt: "beige pants on small table",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3CfdzokUBoyEceRoP249RtQN370/uploaded-1798654592256-k6q30bxr.png",
+              imageAlt: "Black oversized baggy sweatpants with small white logo on a white background",
+              imageFit: "contain",
               href: "#contact"
             }
           ]}
