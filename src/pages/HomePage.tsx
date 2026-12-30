@@ -1,4 +1,5 @@
 import HeroStatsTakeoverMedia from "@/components/sections/hero/HeroStatsTakeoverMedia";
+import ScrollPacedVideo from "@/components/animation/ScrollPacedVideo";
 import ProductShopChequer from "@/components/sections/product/ProductShopChequer";
 import FeaturesRideAlongRows from "@/components/sections/features/FeaturesRideAlongRows";
 import ContactGhostWordCard from "@/components/sections/contact/ContactGhostWordCard";
@@ -23,6 +24,18 @@ export default function HomePage() {
           }}
           loader={false}
         />
+      </div>
+
+      <div id="walkthrough" data-webild-section="ScrollPacedVideo" data-webild-section-id="ScrollPacedVideo-1" data-section="walkthrough">
+        <section data-surface="deep" aria-label="Video walkthrough" className="relative bg-deep">
+          <ScrollPacedVideo
+            videoSrc="https://storage.googleapis.com/webild/default/templates/videos/gym/film.mp4"
+            posterSrc="https://storage.googleapis.com/webild/default/templates/videos/gym/poster.webp"
+            scrollLength="200vh"
+            stillOnReducedMotion
+            className="bg-deep"
+          />
+        </section>
       </div>
 
       <div id="product-shop-chequer" data-webild-section="ProductShopChequer" data-webild-section-id="ProductShopChequer-1" data-section="product-shop-chequer">
