@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Anton&family=Arimo:wght@400;700&family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Arimo:wght@400;700&family=Bebas+Neue&family=Caveat+Brush&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -39,6 +39,7 @@
 
   --font-heading: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
   --font-body: "Inter", Helvetica, Arial, sans-serif;
+  --font-brush: "Caveat Brush", cursive;
   --heading-weight: 400;
   --heading-tracking: 0em;
   --heading-leading: 1.1;
